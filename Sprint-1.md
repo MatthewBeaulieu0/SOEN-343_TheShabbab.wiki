@@ -1,5 +1,5 @@
 
-Thursday, 14th of September 2022
+Meeting on 14th of September 2022
 ================================
 
 Attended by : Matthew, Bogdan, Alexandra, Jonathan, Cédric, Nadia, Jonathan, Agnès
