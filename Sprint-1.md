@@ -3,6 +3,7 @@ Meeting on 14th of Sept. 2022
 ================================
 
 Attended by : Matthew, Bogdan, Alexandra, Jonathan, Cédric, Nadia, Jonathan, Agnès
+
 Absentees : Youssef
 
 
