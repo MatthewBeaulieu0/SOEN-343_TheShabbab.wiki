@@ -2,13 +2,11 @@
 Meeting on 14th of Sept. 2022
 ================================
 
-Attended by : Matthew, Bogdan, Alexandra, Jonathan, Cédric, Nadia, Jonathan, Agnès
+Attended by : Matthew, Bogdan, Alexandra, Jonathan, Cédric, Agnès
 
-Absentees : Youssef
+Absentees : Youssef, Nadia
 
 
-- Presentation (icebreaker, team building discussions, etc.)
-
-- Discussion about frameworks, tools and environment choices
-
-- Division of tasks
+- Distribution of the tasks for the next phase
+- Discussion about the use cases and scenarios
+- Creation of the google docs
